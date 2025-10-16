@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: data_set
+    database: company_dataset
+    schema: public
+    tables: 
+      - name: freecompanydataset
+        columns:
+          - name: id
+            tests:
+              - unique
+              - not_null
